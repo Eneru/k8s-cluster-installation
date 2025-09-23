@@ -1,4 +1,4 @@
 ---
 cloudflared_enabled: false
 cloudflared_kube_api_server_dns: ""
-cloudflared_version: 2021.2.5
+cloudflared_version: 2025.9.1
