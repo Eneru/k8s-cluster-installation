@@ -10,7 +10,7 @@ containerd_use_docker_repo: false
 
 # when using the docker-ce repository, multiple versions are available
 # current stable release of containerd is 1.4.4
-containerd_version: '1.4.4'
+containerd_version: '2.1.4'
 
 # use containerd default configuration file
 containerd_default_config: false

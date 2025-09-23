@@ -21,7 +21,7 @@ cluster_etcd_snapshot_count: 5000
 ####
 # Role - cni
 ####
-cni_plugin: cilium
+cni_plugin: flannel
 
 ####
 # Role - cloudflared
